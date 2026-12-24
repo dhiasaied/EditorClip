@@ -1,0 +1,61 @@
+{% macro icon(name) %}{{ include('partials/_icon.html.twig', {name: name}, with_context = false) }}{% endmacro %}
+{% macro tool(action, icon, label, key = '') %}<button class="round" type="button" data-do="{{ action }}" aria-label="{{ label }}" title="{{ label }}{{ key ? ' (' ~ key ~ ')' }}">{{ _self.icon(icon) }}</button>{% endmacro %}
+<header class="topbar">
+    <a class="brand" href="{{ path('home') }}" data-home aria-label="Back to the home page"><img src="{{ asset('images/mark.svg') }}" alt="" width="30" height="30"></a>
+    <input class="name" type="text" maxlength="80" aria-label="Video name" autocomplete="off" spellcheck="false" data-name>
+    <span class="saved" data-saved role="status"></span>
+    <span class="push"></span>
+    {{ _self.tool('undo', 'undo', 'Undo', 'Ctrl+Z') }}
+    {{ _self.tool('redo', 'redo', 'Redo', 'Ctrl+Y') }}
+    {{ _self.tool('help', 'help', 'Keyboard shortcuts', '?') }}
+    <label class="ratio"><span class="hush">Frame</span><select data-ratio-select><option value="16:9">16:9 Wide</option><option value="9:16">9:16 Story</option><option value="1:1">1:1 Square</option><option value="4:5">4:5 Portrait</option></select></label>
+    <button class="button small" type="button" data-do="export">{{ _self.icon('export') }}<span>Export</span></button>
+</header>
+<nav class="rail" role="tablist" aria-label="Library" data-rail>
+    {% for id, tab in {media: ['media', 'Your files'], footage: ['footage', 'Footage'], text: ['text', 'Text'], music: ['music', 'Music'], overlay: ['overlay', 'Overlays'], join: ['join', 'Transitions'], captions: ['captions', 'Captions'], record: ['record', 'Record']} %}
+        <button type="button" role="tab" id="tab-{{ id }}" aria-controls="shelf" aria-selected="false" data-tab="{{ id }}">{{ _self.icon(tab[0]) }}<span>{{ tab[1] }}</span></button>
+    {% endfor %}
+    <button type="button" class="only-small" data-do="tune">{{ _self.icon('tune') }}<span>Adjust</span></button>
+</nav>
+<section class="panel shelf" id="shelf" role="tabpanel" data-shelf></section>
+<aside class="panel inspector" aria-label="Settings" data-inspector></aside>
+<div class="strip" data-strip role="toolbar" aria-label="Timeline">
+    <div class="group">
+        {{ _self.tool('cut', 'cut', 'Razor: click clips to cut them', 'B') }}
+        {{ _self.tool('split', 'split', 'Split at the playhead', 'S') }}
+        {{ _self.tool('copy', 'copy', 'Duplicate', 'Ctrl+D') }}
+        {{ _self.tool('delete', 'trash', 'Delete', 'Del') }}
+    </div>
+    <div class="group transport">
+        {{ _self.tool('start', 'back', 'Go to the start', 'Home') }}
+        {{ _self.tool('play', 'play', 'Play', 'Space') }}
+        {{ _self.tool('mute', 'sound', 'Mute') }}
+        <span class="time"><b data-time>00:00.00</b> <span data-length>00:00</span></span>
+    </div>
+    <div class="group">
+        <div class="views" role="group" aria-label="Camera">
+            <button type="button" data-view="desk">Desk</button><button type="button" data-view="timeline">Timeline</button><button type="button" data-view="console">Console</button>
+        </div>
+        {{ _self.tool('out', 'minus', 'Zoom out', '-') }}
+        {{ _self.tool('fit', 'fit', 'Fit everything', '0') }}
+        {{ _self.tool('in', 'plus', 'Zoom in', '+') }}
+    </div>
+</div>
+<p class="nudge" data-nudge hidden>The desk is empty. Drop files here, or pick something from Footage.</p>
+<div class="dropzone" data-dropzone hidden><p>Drop to add your files</p></div>
+<input type="file" data-files multiple accept="video/*,audio/*,image/*" hidden>
+
+<dialog class="dialog" data-export aria-labelledby="export-title">
+    <form method="dialog"><button class="round close" aria-label="Close">{{ _self.icon('close') }}</button></form>
+    <h2 id="export-title">Export your video</h2>
+    <div data-export-body></div>
+</dialog>
+<dialog class="dialog" data-keys aria-labelledby="keys-title">
+    <form method="dialog"><button class="round close" aria-label="Close">{{ _self.icon('close') }}</button></form>
+    <h2 id="keys-title">Keyboard shortcuts</h2>
+    <dl class="keys">
+        {% for key, what in {'Space': 'Play or pause', 'S': 'Split at the playhead', 'B': 'Razor on or off', 'Delete': 'Delete the clip', 'Ctrl D': 'Duplicate the clip', 'Ctrl Z': 'Undo', 'Ctrl Y': 'Redo', 'Left, Right': 'One frame, or one second with Shift', 'Alt Left, Right': 'Move the clip a tenth of a second', 'Home, End': 'Start or end', '+ and -': 'Zoom the timeline', '0': 'Fit everything', '1, 2, 3': 'Desk, timeline, console', 'Esc': 'Let go of the clip'} %}
+            <div><dt>{{ key }}</dt><dd>{{ what }}</dd></div>
+        {% endfor %}
+    </dl>
+</dialog>

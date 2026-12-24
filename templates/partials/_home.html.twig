@@ -1,0 +1,80 @@
+{% macro icon(name) %}{{ include('partials/_icon.html.twig', {name: name}, with_context = false) }}{% endmacro %}
+<a class="skip" href="#templates">Skip to templates</a>
+<header class="bar">
+    <a class="brand" href="{{ path('home') }}"><img src="{{ asset('images/mark.svg') }}" alt="" width="34" height="34">EditorClip</a>
+    <nav aria-label="Main">
+        <a href="#templates">Templates</a>
+        <a href="#videos">Your videos</a>
+    </nav>
+    <button class="round" type="button" data-sound aria-pressed="false" aria-label="Sound" title="Sound">{{ _self.icon('mute') }}</button>
+    <button class="button small" type="button" data-new>Create a video</button>
+</header>
+<main>
+    <section class="stop hero" data-stop="0">
+        <div class="copy">
+            <h1>Edit video with your hands</h1>
+            <p>EditorClip lays your timeline on a desk. Pick up a clip, cut it, slide it along, and the monitor follows.</p>
+            <div class="actions">
+                <button class="button" type="button" data-new>Create a video</button>
+                <button class="button ghost" type="button" data-sound-start>Play with sound</button>
+            </div>
+        </div>
+    </section>
+    <section class="stop" data-stop="1">
+        <div class="copy">
+            <h2>Click a clip to cut it</h2>
+            <p>The razor is live. Slice this film wherever you like: it is a real project, not a recording.</p>
+            <div class="actions"><button class="chip" type="button" data-reset>Start over</button><output class="count" data-count></output></div>
+        </div>
+    </section>
+    <section class="stop right" data-stop="2">
+        <div class="copy">
+            <h2>Roll the colour in</h2>
+            <p>Drag the three trackballs to set light, colour and warmth. Or start from a look.</p>
+            <div class="chips" data-looks role="group" aria-label="Looks"></div>
+        </div>
+    </section>
+    <section class="stop" data-stop="3">
+        <div class="copy">
+            <h2>See the beat, cut on it</h2>
+            <p>Sound stands up on the timeline, so the loud moments are easy to find. Choose another tune and watch it change.</p>
+            <div class="chips" data-tunes role="group" aria-label="Music"></div>
+        </div>
+    </section>
+    <section class="stop right" data-stop="4">
+        <div class="copy">
+            <h2>One edit, four shapes</h2>
+            <p>Switch the frame and everything refits: wide for a screen, tall for a phone.</p>
+            <div class="chips" data-ratios role="group" aria-label="Frame"></div>
+            <div class="actions"><button class="button" type="button" data-keep>Open this edit</button></div>
+        </div>
+    </section>
+    <div class="sheet">
+        <section id="templates" tabindex="-1">
+            <h2>Start from a template</h2>
+            <p class="lead">Each one is a finished edit. Open it, swap the words and the clips, and save.</p>
+            <ul class="cards" data-templates>
+                {% for template in templates %}
+                    <li><button class="card" type="button" data-template="{{ template.slug }}">
+                        <span class="still" data-ratio="{{ template.ratio }}"><canvas width="2" height="2" aria-hidden="true"></canvas></span>
+                        <strong>{{ template.name }}</strong><span>{{ template.about }}</span>
+                    </button></li>
+                {% endfor %}
+            </ul>
+        </section>
+        <section id="videos" tabindex="-1">
+            <h2>Your videos</h2>
+            <ul class="cards" data-videos></ul>
+            <p class="empty" data-novideos>Nothing here yet. Videos you make are listed here, in this browser.</p>
+        </section>
+        <section class="facts" aria-labelledby="facts-title">
+            <h2 id="facts-title">Good to know</h2>
+            <dl>
+                <div><dt>Your files stay with you</dt><dd>Imported videos, sounds and pictures are kept in this browser and are never uploaded. Only the edit itself is saved on the server.</dd></div>
+                <div><dt>No account</dt><dd>Your videos are tied to this browser by a cookie. Clear it and they are gone, so save the MP4s you care about.</dd></div>
+                <div><dt>No watermark</dt><dd>Save an MP4 at 480p, 720p or 1080p. It is encoded on your own computer.</dd></div>
+            </dl>
+        </section>
+        <footer><span>EditorClip</span><span>Designed and built by Dhia Eddine Saied</span></footer>
+    </div>
+</main>

@@ -1,0 +1,12 @@
+{% extends 'base.html.twig' %}
+{% block title %}{{ project ? project.name ~ ' | EditorClip' : 'EditorClip, the video editor you can pick up' }}{% endblock %}
+{% block scripts %}{{ importmap('app', {nonce: csp_nonce()}) }}{% endblock %}
+{% block body %}
+    {{ include('partials/_sprite.svg.twig') }}
+    <script type="application/json" id="data">{{ {project: project, templates: templates, projects: projects}|json_encode(constant('JSON_HEX_TAG') b-or constant('JSON_HEX_AMP') b-or constant('JSON_UNESCAPED_UNICODE'))|raw }}</script>
+    <canvas id="scene" aria-label="3D edit suite: a monitor, a timeline with clips and a control surface" role="img"></canvas>
+    <div id="home"{{ project ? ' hidden' }}>{{ include('partials/_home.html.twig') }}</div>
+    <div id="editor"{{ project ? '' : ' hidden' }}>{{ include('partials/_editor.html.twig') }}</div>
+    <div class="toast" role="status" aria-live="polite" hidden></div>
+    <div class="curtain" role="status"><span>Setting up the desk</span></div>
+{% endblock %}

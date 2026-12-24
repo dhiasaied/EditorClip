@@ -1,0 +1,9 @@
+{% extends 'base.html.twig' %}
+{% block title %}Not found | EditorClip{% endblock %}
+{% block body %}
+    <main class="lost">
+        <h1>This video isn’t here</h1>
+        <p>Videos are tied to the browser that made them. It may have been deleted, or made on another device.</p>
+        <a class="button" href="{{ path('home') }}">Back to EditorClip</a>
+    </main>
+{% endblock %}

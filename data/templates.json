@@ -1,0 +1,1373 @@
+[
+ {
+  "slug": "weekend",
+  "name": "Weekend film",
+  "ratio": "16:9",
+  "about": "Five places, one title, a bright tune.",
+  "clips": [
+   {
+    "id": "weekend01",
+    "row": "video",
+    "source": "stock:shore",
+    "name": "",
+    "start": 0,
+    "length": 4,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "look": "none",
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    },
+    "join": null
+   },
+   {
+    "id": "weekend02",
+    "row": "video",
+    "source": "stock:ride",
+    "name": "",
+    "start": 4,
+    "length": 3.4,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "join": {
+     "type": "slide",
+     "length": 0.7
+    },
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "look": "none",
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    }
+   },
+   {
+    "id": "weekend03",
+    "row": "video",
+    "source": "stock:coffee",
+    "name": "",
+    "start": 7.4,
+    "length": 3,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "join": {
+     "type": "iris",
+     "length": 0.7
+    },
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "look": "none",
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    }
+   },
+   {
+    "id": "weekend04",
+    "row": "video",
+    "source": "stock:train",
+    "name": "",
+    "start": 10.4,
+    "length": 3.6,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "join": {
+     "type": "wipe",
+     "length": 0.7
+    },
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "look": "none",
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    }
+   },
+   {
+    "id": "weekend05",
+    "row": "video",
+    "source": "stock:harbour",
+    "name": "",
+    "start": 14,
+    "length": 4,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0.8,
+    "join": {
+     "type": "dissolve",
+     "length": 1
+    },
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "look": "none",
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    }
+   },
+   {
+    "id": "weekend06",
+    "row": "text",
+    "source": "text",
+    "name": "",
+    "start": 0.5,
+    "length": 2.8,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "text": {
+     "content": "Weekend film",
+     "style": "title",
+     "color": "#ffffff"
+    },
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    }
+   },
+   {
+    "id": "weekend07",
+    "row": "text",
+    "source": "text",
+    "name": "",
+    "start": 4.6,
+    "length": 2.4,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "text": {
+     "content": "Saturday\nAlong the canal",
+     "style": "lower",
+     "color": "#ffffff"
+    },
+    "frame": {
+     "x": -0.27,
+     "y": 0.32,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    }
+   },
+   {
+    "id": "weekend08",
+    "row": "text",
+    "source": "text",
+    "name": "",
+    "start": 8,
+    "length": 2,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "text": {
+     "content": "One more cup",
+     "style": "hand",
+     "color": "#2a1346"
+    },
+    "frame": {
+     "x": 0,
+     "y": -0.36,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    }
+   },
+   {
+    "id": "weekend09",
+    "row": "text",
+    "source": "text",
+    "name": "",
+    "start": 14.6,
+    "length": 2.8,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "text": {
+     "content": "Home by dark",
+     "style": "serif",
+     "color": "#ffffff"
+    },
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    }
+   },
+   {
+    "id": "weekend10",
+    "row": "overlay",
+    "source": "sticker:circle",
+    "name": "",
+    "start": 5,
+    "length": 1.9,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "frame": {
+     "x": -0.02,
+     "y": 0.12,
+     "scale": 1.25,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "look": "none",
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    },
+    "join": null
+   },
+   {
+    "id": "weekend11",
+    "row": "music",
+    "source": "music:paper",
+    "name": "",
+    "start": 0,
+    "length": 18,
+    "offset": 0,
+    "speed": 1,
+    "volume": 0.8,
+    "fadeIn": 0,
+    "fadeOut": 1.2
+   },
+   {
+    "id": "weekend12",
+    "row": "voice",
+    "source": "sfx:whoosh",
+    "name": "",
+    "start": 3.7,
+    "length": 0.9,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0
+   },
+   {
+    "id": "weekend13",
+    "row": "voice",
+    "source": "sfx:pop",
+    "name": "",
+    "start": 7.4,
+    "length": 0.25,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0
+   },
+   {
+    "id": "weekend14",
+    "row": "voice",
+    "source": "sfx:whoosh",
+    "name": "",
+    "start": 10.1,
+    "length": 0.9,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  ]
+ },
+ {
+  "slug": "citystory",
+  "name": "City story",
+  "ratio": "9:16",
+  "about": "A vertical cut with stamped words on the beat.",
+  "clips": [
+   {
+    "id": "citystor01",
+    "row": "video",
+    "source": "stock:crossing",
+    "name": "",
+    "start": 0,
+    "length": 3,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "look": "none",
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    },
+    "join": null
+   },
+   {
+    "id": "citystor02",
+    "row": "video",
+    "source": "stock:rain",
+    "name": "",
+    "start": 3,
+    "length": 3,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "join": {
+     "type": "dip",
+     "length": 0.6
+    },
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "look": "none",
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    }
+   },
+   {
+    "id": "citystor03",
+    "row": "video",
+    "source": "stock:harbour",
+    "name": "",
+    "start": 6,
+    "length": 4,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "join": {
+     "type": "zoom",
+     "length": 0.7
+    },
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "look": "none",
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    }
+   },
+   {
+    "id": "citystor04",
+    "row": "text",
+    "source": "text",
+    "name": "",
+    "start": 0.3,
+    "length": 2.4,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "text": {
+     "content": "CITY",
+     "style": "stamp",
+     "color": "#ffffff"
+    },
+    "frame": {
+     "x": 0,
+     "y": -0.3,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    }
+   },
+   {
+    "id": "citystor05",
+    "row": "text",
+    "source": "text",
+    "name": "",
+    "start": 3.5,
+    "length": 2.2,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "text": {
+     "content": "never quite asleep",
+     "style": "marker",
+     "color": "#ffb627"
+    },
+    "frame": {
+     "x": 0,
+     "y": 0.28,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    }
+   },
+   {
+    "id": "citystor06",
+    "row": "text",
+    "source": "text",
+    "name": "",
+    "start": 7,
+    "length": 2.8,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "text": {
+     "content": "See you\ntomorrow",
+     "style": "title",
+     "color": "#ffffff"
+    },
+    "frame": {
+     "x": 0,
+     "y": -0.22,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    }
+   },
+   {
+    "id": "citystor07",
+    "row": "overlay",
+    "source": "sticker:finder",
+    "name": "",
+    "start": 0,
+    "length": 3,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "look": "none",
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    },
+    "join": null
+   },
+   {
+    "id": "citystor08",
+    "row": "music",
+    "source": "music:kickoff",
+    "name": "",
+    "start": 0,
+    "length": 10,
+    "offset": 0,
+    "speed": 1,
+    "volume": 0.8,
+    "fadeIn": 0,
+    "fadeOut": 1.2
+   },
+   {
+    "id": "citystor09",
+    "row": "voice",
+    "source": "sfx:shutter",
+    "name": "",
+    "start": 0.3,
+    "length": 0.3,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0
+   },
+   {
+    "id": "citystor10",
+    "row": "voice",
+    "source": "sfx:whoosh",
+    "name": "",
+    "start": 5.6,
+    "length": 0.9,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  ]
+ },
+ {
+  "slug": "cafe",
+  "name": "Café opening",
+  "ratio": "1:1",
+  "about": "A square post with a date and an address.",
+  "clips": [
+   {
+    "id": "cafe01",
+    "row": "video",
+    "source": "stock:coffee",
+    "name": "",
+    "start": 0,
+    "length": 4.5,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "look": "none",
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    },
+    "join": null
+   },
+   {
+    "id": "cafe02",
+    "row": "video",
+    "source": "stock:meadow",
+    "name": "",
+    "start": 4.5,
+    "length": 3,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "join": {
+     "type": "iris",
+     "length": 0.7
+    },
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "look": "none",
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    }
+   },
+   {
+    "id": "cafe03",
+    "row": "video",
+    "source": "color:#ffb627",
+    "name": "",
+    "start": 7.5,
+    "length": 3.5,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "join": {
+     "type": "slide",
+     "length": 0.7
+    },
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "look": "none",
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    }
+   },
+   {
+    "id": "cafe04",
+    "row": "text",
+    "source": "text",
+    "name": "",
+    "start": 0.6,
+    "length": 3.4,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "text": {
+     "content": "Fresh every morning",
+     "style": "marker",
+     "color": "#6554e5"
+    },
+    "frame": {
+     "x": 0,
+     "y": -0.36,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    }
+   },
+   {
+    "id": "cafe05",
+    "row": "text",
+    "source": "text",
+    "name": "",
+    "start": 7.9,
+    "length": 2.9,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "text": {
+     "content": "Open from\nSaturday",
+     "style": "title",
+     "color": "#2a1346"
+    },
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    }
+   },
+   {
+    "id": "cafe06",
+    "row": "overlay",
+    "source": "sticker:burst",
+    "name": "",
+    "start": 8.6,
+    "length": 2.3,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "frame": {
+     "x": 0.31,
+     "y": 0.3,
+     "scale": 0.7,
+     "turn": 10,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "look": "none",
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    },
+    "join": null
+   },
+   {
+    "id": "cafe07",
+    "row": "music",
+    "source": "music:paper",
+    "name": "",
+    "start": 0,
+    "length": 11,
+    "offset": 0,
+    "speed": 1,
+    "volume": 0.8,
+    "fadeIn": 0,
+    "fadeOut": 1.2
+   },
+   {
+    "id": "cafe08",
+    "row": "voice",
+    "source": "sfx:ding",
+    "name": "",
+    "start": 7.6,
+    "length": 1.8,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  ]
+ },
+ {
+  "slug": "quote",
+  "name": "Quiet words",
+  "ratio": "4:5",
+  "about": "A line of text over rain. Change the words and post it.",
+  "clips": [
+   {
+    "id": "quote01",
+    "row": "video",
+    "source": "stock:rain",
+    "name": "",
+    "start": 0,
+    "length": 8,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0.8,
+    "fadeOut": 0.8,
+    "look": "dusk",
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    },
+    "join": null
+   },
+   {
+    "id": "quote02",
+    "row": "text",
+    "source": "text",
+    "name": "",
+    "start": 0.8,
+    "length": 6.6,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "text": {
+     "content": "Slow is smooth.\nSmooth is fast.",
+     "style": "serif",
+     "color": "#ffffff"
+    },
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    }
+   },
+   {
+    "id": "quote03",
+    "row": "music",
+    "source": "music:tide",
+    "name": "",
+    "start": 0,
+    "length": 8,
+    "offset": 0,
+    "speed": 1,
+    "volume": 0.8,
+    "fadeIn": 0,
+    "fadeOut": 1.2
+   }
+  ]
+ },
+ {
+  "slug": "diary",
+  "name": "Travel diary",
+  "ratio": "16:9",
+  "about": "Typed notes, warm film colour, slow dissolves.",
+  "clips": [
+   {
+    "id": "diary01",
+    "row": "video",
+    "source": "stock:train",
+    "name": "",
+    "start": 0,
+    "length": 4.5,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "look": "film",
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    },
+    "join": null
+   },
+   {
+    "id": "diary02",
+    "row": "video",
+    "source": "stock:dunes",
+    "name": "",
+    "start": 4.5,
+    "length": 4.5,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "look": "film",
+    "join": {
+     "type": "dissolve",
+     "length": 1
+    },
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    }
+   },
+   {
+    "id": "diary03",
+    "row": "video",
+    "source": "stock:shore",
+    "name": "",
+    "start": 9,
+    "length": 4,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "look": "gold",
+    "join": {
+     "type": "dissolve",
+     "length": 1
+    },
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    }
+   },
+   {
+    "id": "diary04",
+    "row": "video",
+    "source": "stock:cabin",
+    "name": "",
+    "start": 13,
+    "length": 4.5,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 1,
+    "join": {
+     "type": "dissolve",
+     "length": 1
+    },
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "look": "none",
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    }
+   },
+   {
+    "id": "diary05",
+    "row": "text",
+    "source": "text",
+    "name": "",
+    "start": 0.6,
+    "length": 3.6,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "text": {
+     "content": "Day 1. Window seat.",
+     "style": "type",
+     "color": "#ffffff"
+    },
+    "frame": {
+     "x": 0,
+     "y": -0.12,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    }
+   },
+   {
+    "id": "diary06",
+    "row": "text",
+    "source": "text",
+    "name": "",
+    "start": 5.2,
+    "length": 3.6,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "text": {
+     "content": "Day 4. Nobody for miles.",
+     "style": "type",
+     "color": "#ffffff"
+    },
+    "frame": {
+     "x": 0,
+     "y": -0.3,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    }
+   },
+   {
+    "id": "diary07",
+    "row": "text",
+    "source": "text",
+    "name": "",
+    "start": 9.6,
+    "length": 3.2,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "text": {
+     "content": "Day 9. Too warm to write.",
+     "style": "type",
+     "color": "#ffffff"
+    },
+    "frame": {
+     "x": 0,
+     "y": 0.1,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    }
+   },
+   {
+    "id": "diary08",
+    "row": "text",
+    "source": "text",
+    "name": "",
+    "start": 13.8,
+    "length": 3.2,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "text": {
+     "content": "Day 15. Snow.",
+     "style": "type",
+     "color": "#ffffff"
+    },
+    "frame": {
+     "x": 0,
+     "y": -0.3,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    }
+   },
+   {
+    "id": "diary09",
+    "row": "music",
+    "source": "music:night",
+    "name": "",
+    "start": 0,
+    "length": 17.5,
+    "offset": 0,
+    "speed": 1,
+    "volume": 0.8,
+    "fadeIn": 0,
+    "fadeOut": 1.2
+   },
+   {
+    "id": "diary10",
+    "row": "voice",
+    "source": "sfx:shutter",
+    "name": "",
+    "start": 4.5,
+    "length": 0.3,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0
+   },
+   {
+    "id": "diary11",
+    "row": "voice",
+    "source": "sfx:shutter",
+    "name": "",
+    "start": 9,
+    "length": 0.3,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  ]
+ },
+ {
+  "slug": "winter",
+  "name": "Winter greeting",
+  "ratio": "9:16",
+  "about": "A card that moves, with room for a name.",
+  "clips": [
+   {
+    "id": "winter01",
+    "row": "video",
+    "source": "stock:cabin",
+    "name": "",
+    "start": 0,
+    "length": 7,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0.6,
+    "fadeOut": 0,
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "look": "none",
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    },
+    "join": null
+   },
+   {
+    "id": "winter02",
+    "row": "video",
+    "source": "color:#6554e5",
+    "name": "",
+    "start": 7,
+    "length": 3,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "join": {
+     "type": "iris",
+     "length": 1
+    },
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "look": "none",
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    }
+   },
+   {
+    "id": "winter03",
+    "row": "text",
+    "source": "text",
+    "name": "",
+    "start": 0.8,
+    "length": 5.4,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "text": {
+     "content": "Warm wishes",
+     "style": "hand",
+     "color": "#ffffff"
+    },
+    "frame": {
+     "x": 0,
+     "y": -0.3,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    }
+   },
+   {
+    "id": "winter04",
+    "row": "text",
+    "source": "text",
+    "name": "",
+    "start": 7.6,
+    "length": 2.4,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "text": {
+     "content": "from all of us",
+     "style": "serif",
+     "color": "#ffffff"
+    },
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    }
+   },
+   {
+    "id": "winter05",
+    "row": "overlay",
+    "source": "sticker:confetti",
+    "name": "",
+    "start": 7.2,
+    "length": 2.8,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "frame": {
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "turn": 0,
+     "opacity": 1,
+     "flip": false,
+     "fit": "fill"
+    },
+    "look": "none",
+    "adjust": {
+     "light": 0,
+     "contrast": 0,
+     "colour": 0,
+     "warmth": 0
+    },
+    "join": null
+   },
+   {
+    "id": "winter06",
+    "row": "music",
+    "source": "music:tide",
+    "name": "",
+    "start": 0,
+    "length": 10,
+    "offset": 0,
+    "speed": 1,
+    "volume": 0.8,
+    "fadeIn": 0,
+    "fadeOut": 1.2
+   },
+   {
+    "id": "winter07",
+    "row": "voice",
+    "source": "sfx:ding",
+    "name": "",
+    "start": 7,
+    "length": 1.8,
+    "offset": 0,
+    "speed": 1,
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  ]
+ }
+]
